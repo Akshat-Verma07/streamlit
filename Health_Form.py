@@ -1,3 +1,6 @@
+#install streamlit 
+# to execute on systems : streamlit run Health_Form.py
+
 import streamlit as st
 from datetime import date
 
